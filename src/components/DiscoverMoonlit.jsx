@@ -66,7 +66,7 @@ const NavLink = ({ href, children, ...props }) => (
   <a href={href} {...props}>{children}</a>
 )
 
-const IMAGE = '/images/hero2.jpg'
+const IMAGE = '/images/hero.jpeg'
 
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches

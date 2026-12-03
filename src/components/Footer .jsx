@@ -227,19 +227,18 @@ const columns = [
       { name: 'Leadership', href: '/about' },
       { name: 'Why owners choose us', href: '/about' },
     ] },
+    // { title: 'Contact', links: [
+    //   { name: 'marketing@moonlithotels.com', href: 'mailto:marketing@moonlithotels.com' },
+    //   { name: 'moonlithotels@gmail.com', href: 'mailto:moonlithotels@gmail.com' },
+    //   { name: 'Contact form', href: '/contact-us' },
+    // ], address: 'Kathmandu, Nepal' },
+  ],
+  [
     { title: 'Contact', links: [
       { name: 'marketing@moonlithotels.com', href: 'mailto:marketing@moonlithotels.com' },
       { name: 'moonlithotels@gmail.com', href: 'mailto:moonlithotels@gmail.com' },
       { name: 'Contact form', href: '/contact-us' },
     ], address: 'Kathmandu, Nepal' },
-  ],
-  [
-    { title: 'Services', links: [
-      { name: 'Management', href: '/services/management' },
-      { name: 'Franchise', href: '/services/franchise' },
-      { name: 'Consulting and pre-opening', href: '/services/consulting' },
-      { name: 'Conversion', href: '/services/conversion' },
-    ] },
     // { title: 'Terms & Policies', links: [
     //   { name: 'Privacy Policy', href: '/privacy-policy' },
     //   { name: 'Terms of Use', href: '/terms' },
@@ -255,10 +254,12 @@ const columns = [
     //   { name: 'Our method', href: '/about#method' },
     // ] },
     { title: 'Moonlit Circle', links: [
-      { name: 'How it works', href: '/loyalty-program#how-it-works' },
-      { name: 'The four tiers', href: '/loyalty-program#tiers' },
-      { name: 'Join free', href: '/loyalty-program#join' },
+      { name: 'How it works', href: '/services' },
+      { name: 'The four tiers', href: '/services' },
+      { name: 'Join free', href: '/services' },
     ] },
+
+    
   ],
 ]
 
