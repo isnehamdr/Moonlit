@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger)
 const commitments = [
   {
     number: '01',
-    title: 'Less plastic',
+    title: 'Less Plastic',
     text: 'Phasing out single-use plastics.',
   },
   {
@@ -18,22 +18,22 @@ const commitments = [
   },
   {
     number: '03',
-    title: 'Cleaner heat',
+    title: 'Cleaner Heat',
     text: 'Solar water heating where feasible.',
   },
   {
     number: '04',
-    title: 'Sorted waste',
+    title: 'Sorted Waste',
     text: 'Four streams; organics composted.',
   },
   {
     number: '05',
-    title: 'Buy local',
+    title: 'Buy Local',
     text: 'A target of at least 40% of F&B spend.',
   },
   {
     number: '06',
-    title: 'Fair work',
+    title: 'Fair Work',
     text: 'Fair pay and open service-charge sharing.',
   },
   {
@@ -124,7 +124,7 @@ export default function Sustainability() {
             id="sustainability-heading"
             className="mt-3 text-[28px] font-bold leading-tight tracking-[-0.01em] text-[#F6F4EF] sm:text-[36px] lg:text-[44px]"
           >
-            Look after the land.
+            Look After The Land
           </h2>
         </div>
 

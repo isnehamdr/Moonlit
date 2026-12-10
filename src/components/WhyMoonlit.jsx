@@ -265,37 +265,37 @@ const icons = {
 const features = [
   {
     icon: 'globe',
-    title: 'International expertise',
+    title: 'International Expertise',
     text: 'With local market knowledge.',
   },
   {
     icon: 'chart',
-    title: 'Proven leadership',
+    title: 'Proven Leadership',
     text: 'From globally recognized hotel brands.',
   },
   {
     icon: 'shield',
-    title: 'Owner-focused',
+    title: 'Owner-Focused',
     text: 'A management approach built around your asset.',
   },
   {
     icon: 'growth',
-    title: 'Data-driven',
+    title: 'Data-Driven',
     text: 'Revenue and profitability strategies.',
   },
   {
     icon: 'moon',
-    title: 'Sustainable growth',
+    title: 'Sustainable Growth',
     text: 'For your business and its community.',
   },
   {
     icon: 'custom',
-    title: 'Customized solutions',
+    title: 'Customized Solutions',
     text: 'Operations that fit your asset.',
   },
   {
     icon: 'handshake',
-    title: 'Long-term partnerships',
+    title: 'Long-term Partnerships',
     text: 'Strategic partners through every cycle.',
   },
 ]
@@ -403,7 +403,7 @@ export default function WhyMoonlit() {
             ref={subRef}
             className="mt-4 text-[15px] leading-relaxed text-[#5F6B7A] sm:text-base lg:text-[17px]"
           >
-            Owner-focused, from day one.
+            Owner-focused, from day one
           </p>
         </div>
 

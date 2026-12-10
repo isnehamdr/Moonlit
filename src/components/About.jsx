@@ -11,7 +11,7 @@ const specialisms = [
 const pillars = [
   {
     id: 'vision',
-    title: 'Our vision',
+    title: 'Our Vision',
     text: 'To be Nepal’s most trusted hotel management and franchise company, creating hospitality brands that deliver lasting value for owners, guests, employees and communities.',
     icon: (
       <>
@@ -22,7 +22,7 @@ const pillars = [
   },
   {
     id: 'mission',
-    title: 'Our mission',
+    title: 'Our Mission',
     text: 'To manage and franchise outstanding hotels and resorts through international best practices, operational excellence and sustainable strategies that maximize asset value and guest satisfaction.',
     icon: (
       <>
@@ -45,7 +45,7 @@ export default function About() {
               id="about-heading"
               className="text-[28px] font-bold leading-tight text-[#0B1B33] sm:text-[34px] lg:text-[40px]"
             >
-              About us
+              About Us
             </h2>
             <div aria-hidden="true" className="mt-3 h-0.5 w-12 bg-[#C6A560]" />
 

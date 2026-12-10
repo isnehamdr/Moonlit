@@ -12,17 +12,17 @@ const NavLink = ({ href, children, ...props }) => (
 const insights = [
   {
     number: '01',
-    title: 'Five costs owners miss before opening',
+    title: 'Five Costs Owners Miss Before Opening',
     text: 'Pre-opening payroll, opening stock and operating supplies, systems and licences, marketing before the first booking, and working capital for the slow first months. Plan them early and the opening budget holds.',
   },
   {
     number: '02',
-    title: 'Why we inspect every room twice',
+    title: 'Why We Inspect Every Room Twice',
     text: 'A guest remembers the room. Our 60-point check covers bed, bath, fittings, amenities and safety, and supervisors inspect a share of rooms every day. Small failures caught early stay small.',
   },
   {
     number: '03',
-    title: 'Local soul is a business strategy',
+    title: 'Local Soul Is A Business Strategy',
     text: 'Local food, craft and people give a hotel something no chain can copy, and they keep money in the community. Done with discipline, it lifts guest scores and margins together.',
   },
 ]
@@ -102,7 +102,7 @@ export default function Insights() {
             id="insights-heading"
             className="mt-3 text-[28px] font-bold leading-tight tracking-[-0.01em] text-[#0B1B33] sm:text-[36px] lg:text-[44px]"
           >
-            Perspectives for owners.
+            Perspectives For Owners
           </h2>
         </div>
 

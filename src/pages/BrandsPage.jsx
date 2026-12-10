@@ -17,7 +17,7 @@ const prefersReducedMotion = () =>
 const tiers = [
   { id: 'luxury', label: 'Luxury', brands: [
     { name: 'Moonlit Grand', tagline: "The city's address", segment: 'Luxury city hotel',
-      guests: 'Corporate, diplomats, weddings, conferences', where: 'Kathmandu, Pokhara, Lalitpur',
+      guests: 'Corporate, diplomats, weddings, conferences, Leisure Travellers ', where: 'Kathmandu, Pokhara, Lalitpur',
       size: '120 to 300 rooms', signature: 'The Moonlit Hour', franchise: 'by approval',
       href: '/brands', image: '/images/MoonlitGrand.png', alt: 'A luxury city hotel' },
     { name: 'Moonlit Sanctuary', tagline: 'Restore in the mountains', segment: 'Luxury resort and wellness',
@@ -27,7 +27,7 @@ const tiers = [
   ] },
   { id: 'upscale', label: 'Upscale', brands: [
     { name: 'Moonlit Select', tagline: 'Smart, comfortable, dependable', segment: 'Upscale business hotel',
-      guests: 'Business travellers, government, NGOs', where: 'Secondary cities',
+      guests: 'Business travellers, government, NGOs, Mice', where: 'Secondary cities',
       size: '60 to 150 rooms', signature: 'Moonlit Morning', franchise: 'available first',
       href: '/brands', image: '/images/MoonlitSelect.png', alt: 'An upscale business hotel' },
   ] },

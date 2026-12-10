@@ -158,7 +158,7 @@ export default function OurMethod() {
             id="method-heading"
             className="mt-3 text-[28px] font-bold leading-tight tracking-[-0.01em] text-[#F6F4EF] sm:text-[36px] lg:text-[44px]"
           >
-            One team, from first sketch to sustained performance.
+            One Team, From First Sketch To Sustained Performance
           </h2>
         </div>
 

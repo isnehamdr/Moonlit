@@ -93,7 +93,7 @@ export default function Leadership() {
   }, [])
 
   return (
-    <section
+    <section id="leadership"
       ref={sectionRef}
       aria-labelledby="leadership-heading"
       className="bg-[#F6F4EF] py-14 sm:py-20 lg:py-24"
@@ -108,7 +108,7 @@ export default function Leadership() {
             id="leadership-heading"
             className="mt-3 text-[28px] font-bold leading-tight tracking-[-0.01em] text-[#0B1B33] sm:text-[36px] lg:text-[44px]"
           >
-            More than 50 years of combined hotel leadership.
+            More Than 50 Years Of Combined Hotel Leadership
           </h2>
         </div>
 

@@ -516,13 +516,13 @@ export default function BrandCollections() {
       <div className="mx-auto max-w-6xl">
         {/* Intro */}
         <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C6A560] sm:text-[11px]">
-          <span aria-hidden="true">+</span> Our brands
+          <span aria-hidden="true">+</span> Our Brands
         </p>
         <h2
           id="brands-title"
           className="mt-3 font-serif text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl"
         >
-          Five brands, one family.
+          Five Brands, One Family
         </h2>
         <p className="mt-5 max-w-xl text-sm leading-relaxed text-[#9DB4D6] sm:text-base">
           Every Moonlit brand carries the same promise and the same MHR mark. Each has its own

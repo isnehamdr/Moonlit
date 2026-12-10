@@ -107,7 +107,7 @@ export default function Destinations() {
           id="destinations-heading"
           className="mt-2 font-serif text-3xl font-bold leading-tight text-[#F6E7C1] sm:text-4xl lg:text-5xl"
         >
-          Nepal, where we work.
+          Nepal, Where We Work
         </h2>
 
         <p className="mt-4 max-w-xl font-sans text-sm leading-relaxed text-[#8FA6C9] sm:text-[15px]">

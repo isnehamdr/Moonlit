@@ -112,7 +112,7 @@ export default function CareersAcademy() {
               id="careers-heading"
               className="mt-3 text-[28px] font-bold leading-tight tracking-[-0.01em] text-[#F6F4EF] sm:text-[36px] lg:text-[44px]"
             >
-              A career, not a job.
+              A Career, Not A Job
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-[#F6F4EF]/75 sm:text-[16px] lg:text-[17px]">
               Join a Nepali hotel company that trains people, promotes from within and gives

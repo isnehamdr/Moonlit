@@ -31,12 +31,7 @@ const HomePage = () => {
        <DevelopWithUs/>
     <MoonlitCircleTiers/>
       <KeyFacts/>
-    
-    
-     
-      
       <DiscoverMoonlit/>
-      
       <WhyMoonlit/>
       <OurMethod/>
       <Leadership/>

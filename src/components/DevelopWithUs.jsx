@@ -38,13 +38,13 @@ export default function DevelopWithUs() {
         {/* eyebrow + heading */}
         <p className="flex items-center gap-2 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C6A560] sm:text-[11px]">
           <Sparkle className="h-3 w-3" />
-          Develop with us
+          Develop With Us
         </p>
         <h2
           id="develop-heading"
           className="mt-3 font-serif text-3xl font-bold leading-tight text-[#F6F4EF] sm:text-4xl lg:text-5xl"
         >
-          Bring a Moonlit brand to your hotel.
+          Bring A Moonlit Brand To Your Hotel
         </h2>
 
         {/* intro + features */}

@@ -68,7 +68,7 @@ export default function SanctuaryGallery() {
           id="sanctuary-heading"
           className="mt-2 font-serif text-3xl font-bold leading-tight text-[#0B1B33] sm:text-4xl lg:text-5xl"
         >
-          A first look at Moonlit Sanctuary.
+          A First Look At Moonlit Sanctuary
         </h2>
 
         <p className="mt-4 max-w-xl font-sans text-sm leading-relaxed text-[#5F6B7A] sm:text-md">

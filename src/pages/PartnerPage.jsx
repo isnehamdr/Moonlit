@@ -895,7 +895,7 @@ export default function PartnerPage() {
       </section>
 
       {/* 2. who it suits and the three routes */}
-      <section aria-labelledby="suits-title" className="bg-[#F6F4EF] py-12 sm:py-16 lg:py-20">
+      <section id='who-we-partner-with' aria-labelledby="suits-title" className="bg-[#F6F4EF] py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div ref={suitsHeadRef} className="mx-auto max-w-3xl text-center">
             <h2 id="suits-title" className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px] lg:text-[36px]">Who we partner with</h2>
