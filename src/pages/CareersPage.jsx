@@ -1,29 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
-/*
-  CAREERS PAGE  (route: /careers)
-  The navbar and footer come from the layout in App.jsx, so they are not repeated here.
-
-  1. Header (Midnight Navy)
-  2. Why join us (Himalayan White)
-  3. Where you could work: the five brands (Royal Navy)
-  4. Open positions and the talent list form (Himalayan White)      id: openings, apply
-  Content comes from the Corporate factsheet and the client's website. No jobs, salaries or benefits are
-  mentioned because none were provided. Add jobs to the `jobs` list below and they appear on the page.
-
-  The form opens the visitor's email app with the message ready to send. Replace `EMAIL` with the HR
-  address, or replace the code in `send()` to post to a server.
-
-  Header photo (optional): public/images/careers-hero.jpg
-
-  Client colours, written as hex codes:
-    Midnight Navy #0B1B33 · Royal Navy #152A4D · Moonlit Gold #C6A560 · Burnished Gold #A8842F
-    Himalayan White #F6F4EF · Slate Stone #5F6B7A
-    Brands: Grand #6B1E2E · Sanctuary #2F5D50 · Select #2A6496 · Inn #B5541C · Hearth #7B3F26
-*/
-
-/* Link used on this page. Pages inside the site use React Router; mailto:, https:// and #section links stay normal links. */
 const NavLink = ({ href, children, ...props }) => {
   const plain = !href || href.startsWith('#') || /^(https?:|mailto:|tel:|\/\/)/.test(href)
   return plain
@@ -40,13 +17,13 @@ const EMAIL = 'marketing@moonlithotels.com' // replace with the HR address when 
 const jobs = []
 
 const why = [
-  { title: 'Train with the Moonlit Academy', text: 'Every team is trained through the Moonlit Academy, from written SOPs to leadership development.',
+  { title: 'Train With The Moonlit Academy', text: 'Every team is trained through the Moonlit Academy, from written SOPs to leadership development.',
     icon: <path d="M3 9l9-5 9 5-9 5-9-5zM7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5" /> },
-  { title: 'Global standards, local soul', text: 'International best practice, applied with a real understanding of Nepal and its people.',
+  { title: 'Global Standards, Local Soul', text: 'International best practice, applied with a real understanding of Nepal and its people.',
     icon: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></> },
-  { title: 'Led by experience', text: 'Founded by award-winning hospitality professionals with more than 50 years of combined leadership.',
+  { title: 'Led By Experience', text: 'Founded by award-winning hospitality professionals with more than 50 years of combined leadership.',
     icon: <path d="M5 20V10M12 20V4M19 20v-7M3 20h18" /> },
-  { title: 'Five brands, one family', text: 'From luxury city hotels to village heritage stays, each brand has its own character and its own guest.',
+  { title: 'Five Brands, One Family', text: 'From luxury city hotels to village heritage stays, each brand has its own character and its own guest.',
     icon: <path d="M3 21V11h6v10M9 21V5h6v16M15 21v-8h6v8" /> },
 ]
 
@@ -226,7 +203,7 @@ export default function CareersPage() {
       <section aria-labelledby="why-title" className="bg-[#F6F4EF] py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 id="why-title" className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px] lg:text-[36px]">Why join us</h2>
+            <h2 id="why-title" className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px] lg:text-[36px]">Why Join Us</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#5F6B7A] sm:text-[17px]">
               Our people are the heart of every Moonlit stay. We train them, trust them and grow with them.
             </p>
@@ -249,7 +226,7 @@ export default function CareersPage() {
       <section aria-labelledby="where-title" className="bg-[#152A4D] py-12 text-[#F6F4EF] sm:py-16 lg:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 id="where-title" className="text-[26px] font-bold leading-tight sm:text-[32px] lg:text-[36px]">Where you could work</h2>
+            <h2 id="where-title" className="text-[26px] font-bold leading-tight sm:text-[32px] lg:text-[36px]">Where You Could Work</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#F6F4EF]/80 sm:text-[17px]">
               Our brands are coming soon, and hotel details are added as each property is confirmed. Hiring and training begin in the pre-opening phase of every property.
             </p>
@@ -274,7 +251,7 @@ export default function CareersPage() {
       <section className="bg-[#F6F4EF] py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div id="openings" className="scroll-mt-40">
-            <h2 className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px]">Open positions</h2>
+            <h2 className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px]">Open Positions</h2>
             {jobs.length > 0 ? (
               <ul className="mt-6 space-y-3">
                 {jobs.map((j) => (
@@ -299,7 +276,7 @@ export default function CareersPage() {
 
           <div id="apply" className="mt-12 grid scroll-mt-40 gap-8 sm:mt-16 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
             <div>
-              <h2 className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px]">Join the talent list</h2>
+              <h2 className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px]">Join The Talent List</h2>
               <p className="mb-6 mt-3 text-[15px] leading-relaxed text-[#5F6B7A] sm:text-[17px]">Tell us who you are and where you would like to work.</p>
               <TalentForm />
             </div>

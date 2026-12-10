@@ -1,5 +1,54 @@
 @import "tailwindcss";
 
+/*
+ * Keep decorative transforms, carousels and off-canvas UI from creating a
+ * horizontal page scrollbar. `clip` does not create a new scroll container,
+ * so sticky elements (such as the site navigation) continue to work.
+ */
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Grid and flex children may otherwise retain their intrinsic width. */
+main,
+section,
+header,
+footer,
+nav,
+article,
+aside,
+form,
+fieldset {
+  min-width: 0;
+}
+
+/* Media should always fit the column that contains it. */
+img,
+picture,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+/* Long labels, email addresses and URLs should wrap instead of widening a card. */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+label,
+dd,
+li {
+  overflow-wrap: anywhere;
+}
+
 /* Montserrat Light */
 @font-face {
   font-family: "Montserrat";

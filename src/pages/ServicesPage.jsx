@@ -298,11 +298,11 @@ const services = [
     provides: ['Brand identity', 'Standards and SOPs', 'Moonlit Academy training', 'Distribution', 'The Moonlit Circle', 'Quality audits'],
     youProvide: ['Operating the hotel to brand standard', 'Franchise fees', 'Audits'],
     note: 'Moonlit Select, Inn and Hearth first. Moonlit Grand and Sanctuary by approval.' },
-  { id: 'consulting', icon: 'consulting', title: 'Consulting and pre-opening', href: '/services/consulting',
+  { id: 'consulting', icon: 'consulting', title: 'Consulting and Pre-opening', href: '/services/consulting',
     lead: 'From first concept to opening day.',
     provides: ['Concept and feasibility', 'Design coordination', 'Budgets', 'SOPs', 'Hiring and training'],
     youProvide: ['Project access', 'Decisions on schedule'] },
-  { id: 'conversion', icon: 'conversion', title: 'Conversion and rebranding', href: '/services/conversion',
+  { id: 'conversion', icon: 'conversion', title: 'Conversion and Rebranding', href: '/services/conversion',
     lead: 'Relaunch an existing hotel.',
     provides: ['An improvement plan', 'A relaunch under your own name (Managed by Moonlit Hotels & Resorts) or a Moonlit brand'],
     youProvide: ['Funding for the improvement plan'] },
@@ -686,7 +686,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div ref={svcHeadRef} className="mx-auto max-w-3xl text-center">
             <h2 id="services-title" className="text-[26px] font-bold leading-tight text-[#0B1B33] sm:text-[32px] lg:text-[36px]">
-              How we can work together
+              How We Can Work Together
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#5F6B7A] sm:text-[17px]">
               Four ways to work with Moonlit Hotels &amp; Resorts. Each one is clear about what we provide and what you provide.
@@ -724,7 +724,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div ref={phasesHeadRef} className="mx-auto max-w-3xl text-center">
             <h2 id="method-title" className="text-[26px] font-bold leading-tight sm:text-[32px] lg:text-[36px]">
-              One team, three phases
+              One Team, Three Phases
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#F6F4EF]/80 sm:text-[17px]">
               The same accountable team guides your property from the first sketch to sustained performance.
@@ -793,7 +793,7 @@ export default function ServicesPage() {
           </div>
 
           <div ref={receiveRef} className="bg-[#0B1B33] p-6 text-[#F6F4EF] sm:p-8 lg:self-start">
-            <h2 className="text-[22px] font-bold leading-tight sm:text-[26px]">What owners receive</h2>
+            <h2 className="text-[22px] font-bold leading-tight sm:text-[26px]">What Owners Receive</h2>
             <div aria-hidden="true" className="mt-3 h-0.5 w-10 bg-[#C6A560]" />
             <ul className="mt-5 space-y-3">
               {receive.map((r) => (
@@ -811,7 +811,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div ref={startHeadRef} className="mx-auto max-w-3xl text-center">
             <h2 id="start-title" className="text-[26px] font-bold leading-tight sm:text-[32px]">
-              How to start
+              How To Start
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#F6F4EF]/80 sm:text-[17px]">
               Fees are discussed openly at proposal stage and tied to performance where the model allows.

@@ -112,7 +112,7 @@ export default function ComingSoon({ brandName = 'Moonlit Sanctuary' }) {
       {/* Card */}
       <div
         ref={cardRef}
-        className="relative z-10 mx-4 w-full max-w-xl border-t-4 border-[#C6A560] bg-[#F6F4EF] p-6 shadow-[0_20px_60px_rgba(0,0,0,0.4)] sm:mx-6 sm:p-10 lg:p-12"
+        className="relative z-10 mx-4 w-[calc(100%-2rem)] max-w-xl border-t-4 border-[#C6A560] bg-[#F6F4EF] p-6 shadow-[0_20px_60px_rgba(0,0,0,0.4)] sm:mx-6 sm:w-[calc(100%-3rem)] sm:p-10 lg:p-12"
       >
         {/* Logo */}
         <div ref={logoRef} className="flex justify-center">

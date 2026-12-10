@@ -27,7 +27,7 @@ const tiers = [
   ] },
   { id: 'upscale', label: 'Upscale', brands: [
     { name: 'Moonlit Select', tagline: 'Smart, comfortable, dependable', segment: 'Upscale business hotel',
-      guests: 'Business travellers, government, NGOs, Mice', where: 'Secondary cities',
+      guests: 'Business travellers, government, NGOs, MICE', where: 'Secondary cities',
       size: '60 to 150 rooms', signature: 'Moonlit Morning', franchise: 'available first',
       href: '/brands', image: '/images/MoonlitSelect.png', alt: 'An upscale business hotel' },
   ] },
